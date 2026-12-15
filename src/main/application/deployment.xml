@@ -23,6 +23,9 @@
                     <availability-zone>us-central1-a</availability-zone>
                     <availability-zone>us-central1-b</availability-zone>
                 </region>
+                <region name="gcp-europe-north1">
+                    <availability-zone>europe-north1-a</availability-zone>
+                </region>
             </prod>
 
             <endpoints>
